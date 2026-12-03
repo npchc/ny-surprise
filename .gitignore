@@ -1,0 +1,5 @@
+node_modules/
+dist/
+qr-output/
+.DS_Store
+*.local
